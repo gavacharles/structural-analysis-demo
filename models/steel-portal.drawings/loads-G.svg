@@ -1,0 +1,164 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 21000 14850">
+<title>Load case G (PERMANENT)</title>
+<rect x="0" y="0" width="21000" height="14850" fill="#ffffff"/>
+<g id="layer-FRAME_THIN" stroke="#9a9a9a" stroke-width="12.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="4400" y1="9407.5" x2="4400" y2="4407.5"/>
+<line x1="4400" y1="4407.5" x2="16400" y2="4407.5"/>
+<line x1="16400" y1="9407.5" x2="16400" y2="4407.5"/>
+</g>
+<g id="layer-TEXT" stroke="#000000" stroke-width="12.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text transform="translate(4550 6907.5)" y="70" font-size="194.4444" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">AB</text>
+<text transform="translate(10400 4557.5)" y="70" font-size="194.4444" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">BC</text>
+<text transform="translate(16550 6907.5)" y="70" font-size="194.4444" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">DC</text>
+<text transform="translate(650 13250)" y="150" font-size="208.3333" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Example: fixed-base portal</text>
+<text transform="translate(650 13575)" y="100" font-size="138.8889" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Characteristic values as entered, unfactored.</text>
+<text transform="translate(9150 12800)" y="175" font-size="243.0556" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Load case G (PERMANENT)</text>
+<text transform="translate(9150 13150)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Sheet: loads-G</text>
+<text transform="translate(15900 12800)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Scale 1:50 at A3</text>
+<text transform="translate(15900 13080)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Date: 2026-12-07</text>
+<text transform="translate(15900 13360)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Source: steel-portal.toml</text>
+<text transform="translate(15900 13640)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Drawn by draw.py (drawings package)</text>
+<text transform="translate(15900 13920)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Dimensions in mm unless noted</text>
+</g>
+<g id="layer-SUPPORTS" stroke="#000000" stroke-width="12.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="4150" y1="9407.5" x2="4650" y2="9407.5"/>
+<line x1="4150" y1="9407.5" x2="4075" y2="9482.5"/>
+<line x1="4250" y1="9407.5" x2="4175" y2="9482.5"/>
+<line x1="4350" y1="9407.5" x2="4275" y2="9482.5"/>
+<line x1="4450" y1="9407.5" x2="4375" y2="9482.5"/>
+<line x1="4550" y1="9407.5" x2="4475" y2="9482.5"/>
+<line x1="4650" y1="9407.5" x2="4575" y2="9482.5"/>
+<line x1="16150" y1="9407.5" x2="16650" y2="9407.5"/>
+<line x1="16150" y1="9407.5" x2="16075" y2="9482.5"/>
+<line x1="16250" y1="9407.5" x2="16175" y2="9482.5"/>
+<line x1="16350" y1="9407.5" x2="16275" y2="9482.5"/>
+<line x1="16450" y1="9407.5" x2="16375" y2="9482.5"/>
+<line x1="16550" y1="9407.5" x2="16475" y2="9482.5"/>
+<line x1="16650" y1="9407.5" x2="16575" y2="9482.5"/>
+</g>
+<g id="layer-LOADS" stroke="#b5530b" stroke-width="12.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="4400" y1="9140.9258" x2="4400" y2="9327.5"/>
+<polygon points="4400,9407.5 4428,9327.5 4372,9327.5" fill="#b5530b"/>
+<line x1="4400" y1="8724.2591" x2="4400" y2="8910.8333"/>
+<polygon points="4400,8990.8333 4428,8910.8333 4372,8910.8333" fill="#b5530b"/>
+<line x1="4400" y1="8307.5924" x2="4400" y2="8494.1667"/>
+<polygon points="4400,8574.1667 4428,8494.1667 4372,8494.1667" fill="#b5530b"/>
+<line x1="4400" y1="7890.9258" x2="4400" y2="8077.5"/>
+<polygon points="4400,8157.5 4428,8077.5 4372,8077.5" fill="#b5530b"/>
+<line x1="4400" y1="7474.2591" x2="4400" y2="7660.8333"/>
+<polygon points="4400,7740.8333 4428,7660.8333 4372,7660.8333" fill="#b5530b"/>
+<line x1="4400" y1="7057.5924" x2="4400" y2="7244.1667"/>
+<polygon points="4400,7324.1667 4428,7244.1667 4372,7244.1667" fill="#b5530b"/>
+<line x1="4400" y1="6640.9258" x2="4400" y2="6827.5"/>
+<polygon points="4400,6907.5 4428,6827.5 4372,6827.5" fill="#b5530b"/>
+<line x1="4400" y1="6224.2591" x2="4400" y2="6410.8333"/>
+<polygon points="4400,6490.8333 4428,6410.8333 4372,6410.8333" fill="#b5530b"/>
+<line x1="4400" y1="5807.5924" x2="4400" y2="5994.1667"/>
+<polygon points="4400,6074.1667 4428,5994.1667 4372,5994.1667" fill="#b5530b"/>
+<line x1="4400" y1="5390.9258" x2="4400" y2="5577.5"/>
+<polygon points="4400,5657.5 4428,5577.5 4372,5577.5" fill="#b5530b"/>
+<line x1="4400" y1="4974.2591" x2="4400" y2="5160.8333"/>
+<polygon points="4400,5240.8333 4428,5160.8333 4372,5160.8333" fill="#b5530b"/>
+<line x1="4400" y1="4557.5924" x2="4400" y2="4744.1667"/>
+<polygon points="4400,4824.1667 4428,4744.1667 4372,4744.1667" fill="#b5530b"/>
+<line x1="4400" y1="4140.9258" x2="4400" y2="4327.5"/>
+<polygon points="4400,4407.5 4428,4327.5 4372,4327.5" fill="#b5530b"/>
+<polyline points="4400,9140.9258 4400,8724.2591 4400,8307.5924 4400,7890.9258 4400,7474.2591 4400,7057.5924 4400,6640.9258 4400,6224.2591 4400,5807.5924 4400,5390.9258 4400,4974.2591 4400,4557.5924 4400,4140.9258"/>
+<text transform="translate(4500 7815.9258)" y="0" font-size="159.7222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#b5530b" stroke="none">0.8468 kN/m</text>
+<line x1="4400" y1="4151.5108" x2="4400" y2="4327.5"/>
+<polygon points="4400,4407.5 4428,4327.5 4372,4327.5" fill="#b5530b"/>
+<line x1="5400" y1="4151.5108" x2="5400" y2="4327.5"/>
+<polygon points="5400,4407.5 5428,4327.5 5372,4327.5" fill="#b5530b"/>
+<line x1="6400" y1="4151.5108" x2="6400" y2="4327.5"/>
+<polygon points="6400,4407.5 6428,4327.5 6372,4327.5" fill="#b5530b"/>
+<line x1="7400" y1="4151.5108" x2="7400" y2="4327.5"/>
+<polygon points="7400,4407.5 7428,4327.5 7372,4327.5" fill="#b5530b"/>
+<line x1="8400" y1="4151.5108" x2="8400" y2="4327.5"/>
+<polygon points="8400,4407.5 8428,4327.5 8372,4327.5" fill="#b5530b"/>
+<line x1="9400" y1="4151.5108" x2="9400" y2="4327.5"/>
+<polygon points="9400,4407.5 9428,4327.5 9372,4327.5" fill="#b5530b"/>
+<line x1="10400" y1="4151.5108" x2="10400" y2="4327.5"/>
+<polygon points="10400,4407.5 10428,4327.5 10372,4327.5" fill="#b5530b"/>
+<line x1="11400" y1="4151.5108" x2="11400" y2="4327.5"/>
+<polygon points="11400,4407.5 11428,4327.5 11372,4327.5" fill="#b5530b"/>
+<line x1="12400" y1="4151.5108" x2="12400" y2="4327.5"/>
+<polygon points="12400,4407.5 12428,4327.5 12372,4327.5" fill="#b5530b"/>
+<line x1="13400" y1="4151.5108" x2="13400" y2="4327.5"/>
+<polygon points="13400,4407.5 13428,4327.5 13372,4327.5" fill="#b5530b"/>
+<line x1="14400" y1="4151.5108" x2="14400" y2="4327.5"/>
+<polygon points="14400,4407.5 14428,4327.5 14372,4327.5" fill="#b5530b"/>
+<line x1="15400" y1="4151.5108" x2="15400" y2="4327.5"/>
+<polygon points="15400,4407.5 15428,4327.5 15372,4327.5" fill="#b5530b"/>
+<line x1="16400" y1="4151.5108" x2="16400" y2="4327.5"/>
+<polygon points="16400,4407.5 16428,4327.5 16372,4327.5" fill="#b5530b"/>
+<polyline points="4400,4151.5108 5400,4151.5108 6400,4151.5108 7400,4151.5108 8400,4151.5108 9400,4151.5108 10400,4151.5108 11400,4151.5108 12400,4151.5108 13400,4151.5108 14400,4151.5108 15400,4151.5108 16400,4151.5108"/>
+<text transform="translate(7400 4076.5108)" y="0" font-size="159.7222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#b5530b" stroke="none">0.6543 kN/m</text>
+<line x1="4400" y1="3857.5" x2="4400" y2="4327.5"/>
+<polygon points="4400,4407.5 4428,4327.5 4372,4327.5" fill="#b5530b"/>
+<line x1="5400" y1="3857.5" x2="5400" y2="4327.5"/>
+<polygon points="5400,4407.5 5428,4327.5 5372,4327.5" fill="#b5530b"/>
+<line x1="6400" y1="3857.5" x2="6400" y2="4327.5"/>
+<polygon points="6400,4407.5 6428,4327.5 6372,4327.5" fill="#b5530b"/>
+<line x1="7400" y1="3857.5" x2="7400" y2="4327.5"/>
+<polygon points="7400,4407.5 7428,4327.5 7372,4327.5" fill="#b5530b"/>
+<line x1="8400" y1="3857.5" x2="8400" y2="4327.5"/>
+<polygon points="8400,4407.5 8428,4327.5 8372,4327.5" fill="#b5530b"/>
+<line x1="9400" y1="3857.5" x2="9400" y2="4327.5"/>
+<polygon points="9400,4407.5 9428,4327.5 9372,4327.5" fill="#b5530b"/>
+<line x1="10400" y1="3857.5" x2="10400" y2="4327.5"/>
+<polygon points="10400,4407.5 10428,4327.5 10372,4327.5" fill="#b5530b"/>
+<line x1="11400" y1="3857.5" x2="11400" y2="4327.5"/>
+<polygon points="11400,4407.5 11428,4327.5 11372,4327.5" fill="#b5530b"/>
+<line x1="12400" y1="3857.5" x2="12400" y2="4327.5"/>
+<polygon points="12400,4407.5 12428,4327.5 12372,4327.5" fill="#b5530b"/>
+<line x1="13400" y1="3857.5" x2="13400" y2="4327.5"/>
+<polygon points="13400,4407.5 13428,4327.5 13372,4327.5" fill="#b5530b"/>
+<line x1="14400" y1="3857.5" x2="14400" y2="4327.5"/>
+<polygon points="14400,4407.5 14428,4327.5 14372,4327.5" fill="#b5530b"/>
+<line x1="15400" y1="3857.5" x2="15400" y2="4327.5"/>
+<polygon points="15400,4407.5 15428,4327.5 15372,4327.5" fill="#b5530b"/>
+<line x1="16400" y1="3857.5" x2="16400" y2="4327.5"/>
+<polygon points="16400,4407.5 16428,4327.5 16372,4327.5" fill="#b5530b"/>
+<polyline points="4400,3857.5 5400,3857.5 6400,3857.5 7400,3857.5 8400,3857.5 9400,3857.5 10400,3857.5 11400,3857.5 12400,3857.5 13400,3857.5 14400,3857.5 15400,3857.5 16400,3857.5"/>
+<text transform="translate(7400 3782.5)" y="0" font-size="159.7222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#b5530b" stroke="none">6 kN/m</text>
+<line x1="16400" y1="9140.9258" x2="16400" y2="9327.5"/>
+<polygon points="16400,9407.5 16428,9327.5 16372,9327.5" fill="#b5530b"/>
+<line x1="16400" y1="8724.2591" x2="16400" y2="8910.8333"/>
+<polygon points="16400,8990.8333 16428,8910.8333 16372,8910.8333" fill="#b5530b"/>
+<line x1="16400" y1="8307.5924" x2="16400" y2="8494.1667"/>
+<polygon points="16400,8574.1667 16428,8494.1667 16372,8494.1667" fill="#b5530b"/>
+<line x1="16400" y1="7890.9258" x2="16400" y2="8077.5"/>
+<polygon points="16400,8157.5 16428,8077.5 16372,8077.5" fill="#b5530b"/>
+<line x1="16400" y1="7474.2591" x2="16400" y2="7660.8333"/>
+<polygon points="16400,7740.8333 16428,7660.8333 16372,7660.8333" fill="#b5530b"/>
+<line x1="16400" y1="7057.5924" x2="16400" y2="7244.1667"/>
+<polygon points="16400,7324.1667 16428,7244.1667 16372,7244.1667" fill="#b5530b"/>
+<line x1="16400" y1="6640.9258" x2="16400" y2="6827.5"/>
+<polygon points="16400,6907.5 16428,6827.5 16372,6827.5" fill="#b5530b"/>
+<line x1="16400" y1="6224.2591" x2="16400" y2="6410.8333"/>
+<polygon points="16400,6490.8333 16428,6410.8333 16372,6410.8333" fill="#b5530b"/>
+<line x1="16400" y1="5807.5924" x2="16400" y2="5994.1667"/>
+<polygon points="16400,6074.1667 16428,5994.1667 16372,5994.1667" fill="#b5530b"/>
+<line x1="16400" y1="5390.9258" x2="16400" y2="5577.5"/>
+<polygon points="16400,5657.5 16428,5577.5 16372,5577.5" fill="#b5530b"/>
+<line x1="16400" y1="4974.2591" x2="16400" y2="5160.8333"/>
+<polygon points="16400,5240.8333 16428,5160.8333 16372,5160.8333" fill="#b5530b"/>
+<line x1="16400" y1="4557.5924" x2="16400" y2="4744.1667"/>
+<polygon points="16400,4824.1667 16428,4744.1667 16372,4744.1667" fill="#b5530b"/>
+<line x1="16400" y1="4140.9258" x2="16400" y2="4327.5"/>
+<polygon points="16400,4407.5 16428,4327.5 16372,4327.5" fill="#b5530b"/>
+<polyline points="16400,9140.9258 16400,8724.2591 16400,8307.5924 16400,7890.9258 16400,7474.2591 16400,7057.5924 16400,6640.9258 16400,6224.2591 16400,5807.5924 16400,5390.9258 16400,4974.2591 16400,4557.5924 16400,4140.9258"/>
+<text transform="translate(16500 7815.9258)" y="0" font-size="159.7222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#b5530b" stroke="none">0.8468 kN/m</text>
+</g>
+<g id="layer-BORDER" stroke="#000000" stroke-width="25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="500,14350 20500,14350 20500,500 500,500"/>
+<line x1="500" y1="12650" x2="20500" y2="12650"/>
+</g>
+<g id="layer-TITLE" stroke="#000000" stroke-width="12.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="9000" y1="14350" x2="9000" y2="12650"/>
+<line x1="15750" y1="14350" x2="15750" y2="12650"/>
+</g>
+<g id="layer-STAMP" stroke="#c00000" stroke-width="17.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text transform="translate(650 12800)" y="225" font-size="312.5" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#c00000" stroke="none">ENGINEER'S SKETCH - NOT FOR CONSTRUCTION</text>
+</g>
+</svg>

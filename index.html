@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Structural frame analysis: demo outputs</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root { --ink: #1d2327; --mute: #5b6670; --rule: #d9dee2; --paper: #fbfbf9; --accent: #1f5f8b; --warn: #c9a227; }
+  body { margin: 0; background: var(--paper); color: var(--ink); font: 16px/1.6 "IBM Plex Sans", system-ui, sans-serif; }
+  main { max-width: 980px; margin: 0 auto; padding: 40px 24px 72px; }
+  h1 { font: 600 34px/1.15 "IBM Plex Sans Condensed", sans-serif; margin: 0 0 8px; }
+  h2 { font: 600 21px/1.3 "IBM Plex Sans Condensed", sans-serif; margin: 44px 0 12px; }
+  .lede { color: var(--mute); max-width: 720px; margin: 0; }
+  .note { border-left: 4px solid var(--warn); background: #fff8e1; padding: 10px 16px; margin: 24px 0; font-size: 14.5px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+  .card { background: #fff; border: 1px solid var(--rule); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; }
+  .card img { width: 100%; aspect-ratio: 297 / 210; object-fit: contain; background: #fff; border-bottom: 1px solid var(--rule); }
+  .card .body { padding: 14px 16px 16px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+  .card h3 { margin: 0; font: 600 18px "IBM Plex Sans Condensed", sans-serif; }
+  .card p { margin: 0; font-size: 14.5px; color: var(--mute); }
+  .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
+  .links a { font-size: 14px; text-decoration: none; color: var(--accent); border: 1px solid var(--rule); border-radius: 4px; padding: 4px 10px; }
+  .links a.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .sheets { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 12px; }
+  .sheets a { display: block; text-decoration: none; color: var(--ink); font-size: 13px; }
+  .sheets img { width: 100%; aspect-ratio: 297 / 210; object-fit: contain; background: #fff; border: 1px solid var(--rule); }
+  ul { padding-left: 20px; } li { margin: 4px 0; }
+  footer { margin-top: 56px; color: var(--mute); font-size: 13px; border-top: 1px solid var(--rule); padding-top: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Structural frame analysis: demo outputs</h1>
+  <p class="lede">What the tool produces from a single model file: a 2D frame analysis, member checks to the Eurocodes with UK National Annex values, an interactive results viewer, a full calculation report and engineer's sketches.</p>
+
+  <div class="note"><strong>Demonstration only, not for design.</strong> The combination and partial factors agree with the textbooks that quote the UK National Annex, but have not been checked against BS EN 1990 or the Eurocode texts themselves, so they are marked <strong>UNVERIFIED</strong> in every report. Drawings are engineer's sketches, <strong>not for construction</strong>. Section properties in these demos are notional.</div>
+
+  <h2>Models</h2>
+  <div class="cards">
+    <div class="card">
+      <img src="models/steel-portal.drawings/My-ULS_STR.svg" alt="Bending moment envelope of the steel portal frame">
+      <div class="body">
+        <h3>Steel portal frame</h3>
+        <p>Fixed-base portal, 12 m span, 5 m to the eaves, under permanent, imposed and wind load. 15 load combinations, a buckling check (αcr) and steel member checks to EN 1993-1-1: cross-section, flexural buckling, lateral–torsional buckling and interaction.</p>
+        <div class="links">
+          <a class="primary" href="models/steel-portal.html">Interactive viewer</a>
+          <a href="models/report.html?m=steel-portal">Report</a>
+          <a href="models/steel-portal.drawings/all-sheets.pdf">Drawings (PDF)</a>
+          <a href="models/steel-portal.toml">Input</a>
+        </div>
+      </div>
+    </div>
+    <div class="card">
+      <img src="models/rc-frame.drawings/B1-sections.svg" alt="Reinforced concrete beam cross-sections">
+      <div class="body">
+        <h3>Reinforced concrete frame</h3>
+        <p>RC portal with a beam and two columns. 24 load combinations and member checks to EN 1992-1-1: bending, shear, column N + M, cracking and deflection. Both columns fail their N + M check on purpose, to show how a failure is reported and stamped on the sketches.</p>
+        <div class="links">
+          <a class="primary" href="models/rc-frame.html">Interactive viewer</a>
+          <a href="models/report.html?m=rc-frame">Report</a>
+          <a href="models/rc-frame.drawings/all-sheets.pdf">Drawings (PDF)</a>
+          <a href="models/rc-frame.toml">Input</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <h2>RC frame sketches</h2>
+  <div class="sheets">
+    <a href="models/rc-frame.drawings/frame-geometry.svg"><img src="models/rc-frame.drawings/frame-geometry.svg" alt="">Frame geometry</a>
+    <a href="models/rc-frame.drawings/loads-G.svg"><img src="models/rc-frame.drawings/loads-G.svg" alt="">Permanent load</a>
+    <a href="models/rc-frame.drawings/My-ULS_STR.svg"><img src="models/rc-frame.drawings/My-ULS_STR.svg" alt="">Bending moment, ULS envelope</a>
+    <a href="models/rc-frame.drawings/Vz-ULS_STR.svg"><img src="models/rc-frame.drawings/Vz-ULS_STR.svg" alt="">Shear force, ULS envelope</a>
+    <a href="models/rc-frame.drawings/deflection-SLS_CHAR.svg"><img src="models/rc-frame.drawings/deflection-SLS_CHAR.svg" alt="">Deflection, SLS envelope</a>
+    <a href="models/rc-frame.drawings/B1-elevation.svg"><img src="models/rc-frame.drawings/B1-elevation.svg" alt="">Beam B1 elevation</a>
+    <a href="models/rc-frame.drawings/B1-sections.svg"><img src="models/rc-frame.drawings/B1-sections.svg" alt="">Beam B1 sections</a>
+    <a href="models/rc-frame.drawings/C1-section.svg"><img src="models/rc-frame.drawings/C1-section.svg" alt="">Column C1 section</a>
+  </div>
+  <p style="font-size:14px;color:var(--mute)">Every sheet is also available as a DXF for CAD, linked from section 12 of each report.</p>
+
+  <h2>How it is checked</h2>
+  <ul>
+    <li>The analysis engine is tested against closed-form solutions, published benchmarks (Code_Aster) and two independent solvers (PyNite and OpenSees). At present that is about 1,800 automated tests.</li>
+    <li>Each run checks itself: equilibrium at every node and for the whole frame, and agreement between the member diagrams and the end forces. The results are in section 8 of every report.</li>
+    <li>Steel and concrete code values are compared with Arya, <em>Design of Structural Elements</em> (2009), SCI design guides and <em>How to Design Concrete Structures using Eurocode 2</em>. Where the Eurocode text itself has not been seen, a value is marked UNVERIFIED.</li>
+  </ul>
+
+  <footer>Static snapshot of outputs from the tool. The analysis runs locally from a TOML model file; this page does not run it. Generated <span id="d">2026-12-07</span>.</footer>
+</main>
+</body>
+</html>

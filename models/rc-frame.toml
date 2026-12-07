@@ -1,0 +1,53 @@
+analysis = "PLANE_FRAME"
+title = "RC portal demo"
+materials = [ { id = "C", E = "33 GPa", G = "13.75 GPa", density = "2500 kg/m3", alpha = "10e-6 /K" } ]
+sections = [
+  { id = "col", A = "0.09 m2", Iy = "0.000675 m4", Iz = "0.000675 m4", J = "0.00114 m4" },
+  { id = "bm", A = "0.18 m2", Iy = "0.0054 m4", Iz = "0.00135 m4", J = "0.0032 m4" },
+]
+nodes = [ { id = "A", x = "0 m", z = "0 m" }, { id = "B", x = "0 m", z = "4 m" },
+          { id = "C", x = "7 m", z = "4 m" }, { id = "D", x = "7 m", z = "0 m" } ]
+members = [ { id = "C1", i = "A", j = "B", material = "C", section = "col" },
+            { id = "B1", i = "B", j = "C", material = "C", section = "bm" },
+            { id = "C2", i = "D", j = "C", material = "C", section = "col" } ]
+supports = [ { node = "A", uX = "fixed", uZ = "fixed", rY = "fixed" }, { node = "D", uX = "fixed", uZ = "fixed", rY = "fixed" } ]
+[[load_cases]]
+id = "G"
+action = "PERMANENT"
+loads = [ { type = "dist", member = "B1", w_a = "30 kN/m", w_b = "30 kN/m", dir = "gravity" },
+          { type = "nodal", node = "B", FZ = "-400 kN" }, { type = "nodal", node = "C", FZ = "-400 kN" } ]
+[[load_cases]]
+id = "Q"
+action = "IMPOSED_B"
+loads = [ { type = "dist", member = "B1", w_a = "15 kN/m", w_b = "15 kN/m", dir = "gravity" } ]
+[[load_cases]]
+id = "W"
+action = "WIND"
+loads = [ { type = "nodal", node = "B", FX = "20 kN" } ]
+
+[[concrete_design.members]]
+members = ["B1"]
+type = "beam"
+concrete = "C30/37"
+b = "300 mm"
+h = "600 mm"
+cover = "35 mm"
+top = "3H20"
+bottom = "3H25"
+links = "H10@200"
+beff = "1300 mm"
+hf = "175 mm"
+span_type = "end"
+zones = [ { from = "0 m", to = "1.5 m", top = "4H25", links = "H10@125" }, { from = "5.5 m", to = "7 m", top = "4H25", links = "H10@125" } ]
+
+[[concrete_design.members]]
+members = ["C1", "C2"]
+type = "column"
+concrete = "C30/37"
+b = "300 mm"
+h = "300 mm"
+cover = "35 mm"
+bars_each_face = "3H20"
+links = "H8@240"
+l0 = "5.6 m"
+mode = "sway"

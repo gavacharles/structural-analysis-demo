@@ -1,0 +1,64 @@
+# Template model for run.py: a fixed-base portal, 12 m span, 5 m eaves, under G, Q and W.
+# Schema: the [case.model] tables of verification/README.md, at top level.
+# Section values are notional (not taken from a section table).
+
+title = "Example: fixed-base portal"
+analysis = "PLANE_FRAME"
+buckling_cases = ["G"]
+
+materials = [ { id = "S355", E = "210 GPa", G = "81 GPa", density = "7850 kg/m3", alpha = "12e-6 /K" } ]
+sections = [
+  { id = "col", A = "110 cm2", Iy = "14300 cm4", Iz = "4800 cm4", J = "100 cm4", source = "notional" },
+  { id = "raf", A = "85 cm2", Iy = "29400 cm4", Iz = "1500 cm4", J = "60 cm4", source = "notional" },
+]
+nodes = [
+  { id = "A", x = "0 m", z = "0 m" }, { id = "B", x = "0 m", z = "5 m" },
+  { id = "C", x = "12 m", z = "5 m" }, { id = "D", x = "12 m", z = "0 m" },
+]
+members = [
+  { id = "AB", i = "A", j = "B", material = "S355", section = "col" },
+  { id = "BC", i = "B", j = "C", material = "S355", section = "raf" },
+  { id = "DC", i = "D", j = "C", material = "S355", section = "col" },
+]
+supports = [
+  { node = "A", uX = "fixed", uZ = "fixed", rY = "fixed" },
+  { node = "D", uX = "fixed", uZ = "fixed", rY = "fixed" },
+]
+
+[[load_cases]]
+id = "G"
+action = "PERMANENT"
+loads = [
+  { type = "self_weight", factor = 1 },
+  { type = "dist", member = "BC", w_a = "6 kN/m", w_b = "6 kN/m", dir = "gravity" },
+]
+
+[[load_cases]]
+id = "Q"
+action = "IMPOSED_H_ROOF"
+# The generator never combines roof imposed load with wind (combination_rules.exclusive_actions).
+loads = [ { type = "dist", member = "BC", w_a = "3 kN/m", w_b = "3 kN/m", dir = "gravity" } ]
+
+[[load_cases]]
+id = "W"
+action = "WIND"
+loads = [
+  { type = "dist", member = "AB", w_a = "2.5 kN/m", w_b = "2.5 kN/m", dir = "X" },
+  { type = "nodal", node = "C", FX = "4 kN" },
+]
+
+[[steel_design.members]]
+members = ["AB", "DC"]
+section = "254x254x89"
+grade = "S355"
+Lcr_y = "5 m"
+in_plane_mode = "sway"
+restraints = ["2.5 m"]
+
+[[steel_design.members]]
+members = ["BC"]
+section = "457x191x67"
+grade = "S355"
+Lcr_y = "12 m"
+in_plane_mode = "sway"
+restraints = ["3 m", "6 m", "9 m"]

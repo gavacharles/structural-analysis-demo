@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 21000 14850">
+<title>Axial force N (kN), ULS_STR</title>
+<rect x="0" y="0" width="21000" height="14850" fill="#ffffff"/>
+<g id="layer-FRAME" stroke="#000000" stroke-width="25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="6441" y1="8543.4089" x2="6441" y2="4543.4089"/>
+<line x1="6441" y1="4543.4089" x2="13441" y2="4543.4089"/>
+<line x1="13441" y1="8543.4089" x2="13441" y2="4543.4089"/>
+</g>
+<g id="layer-TEXT" stroke="#000000" stroke-width="12.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text transform="translate(6591 6543.4089)" y="70" font-size="194.4444" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">C1</text>
+<text transform="translate(9941 4693.4089)" y="70" font-size="194.4444" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">B1</text>
+<text transform="translate(13591 6543.4089)" y="70" font-size="194.4444" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">C2</text>
+<text transform="translate(650 13250)" y="150" font-size="208.3333" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">RC portal demo</text>
+<text transform="translate(650 13575)" y="73.2143" font-size="101.6865" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Axial force N (kN) (tension positive, drawn on the +z side): envelope of the 17 ULS_STR combinations (largest and smallest at each station).</text>
+<text transform="translate(650 13755)" y="100" font-size="138.8889" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Labels: largest and smallest value per member. Values read from frame_engine at each station;</text>
+<text transform="translate(650 13935)" y="100" font-size="138.8889" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">the calculation report is the record.</text>
+<text transform="translate(9150 12800)" y="175" font-size="243.0556" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Axial force N (kN), ULS_STR</text>
+<text transform="translate(9150 13150)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Sheet: N-ULS_STR</text>
+<text transform="translate(15900 12800)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Scale 1:50 at A3</text>
+<text transform="translate(15900 13080)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Date: 2026-12-07</text>
+<text transform="translate(15900 13360)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Source: rc-frame.toml</text>
+<text transform="translate(15900 13640)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Drawn by draw.py (drawings package)</text>
+<text transform="translate(15900 13920)" y="125" font-size="173.6111" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Dimensions in mm unless noted</text>
+</g>
+<g id="layer-SUPPORTS" stroke="#000000" stroke-width="12.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="6191" y1="8543.4089" x2="6691" y2="8543.4089"/>
+<line x1="6191" y1="8543.4089" x2="6116" y2="8618.4089"/>
+<line x1="6291" y1="8543.4089" x2="6216" y2="8618.4089"/>
+<line x1="6391" y1="8543.4089" x2="6316" y2="8618.4089"/>
+<line x1="6491" y1="8543.4089" x2="6416" y2="8618.4089"/>
+<line x1="6591" y1="8543.4089" x2="6516" y2="8618.4089"/>
+<line x1="6691" y1="8543.4089" x2="6616" y2="8618.4089"/>
+<line x1="13191" y1="8543.4089" x2="13691" y2="8543.4089"/>
+<line x1="13191" y1="8543.4089" x2="13116" y2="8618.4089"/>
+<line x1="13291" y1="8543.4089" x2="13216" y2="8618.4089"/>
+<line x1="13391" y1="8543.4089" x2="13316" y2="8618.4089"/>
+<line x1="13491" y1="8543.4089" x2="13416" y2="8618.4089"/>
+<line x1="13591" y1="8543.4089" x2="13516" y2="8618.4089"/>
+<line x1="13691" y1="8543.4089" x2="13616" y2="8618.4089"/>
+</g>
+<g id="layer-DIAGRAM" stroke="#c00000" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="6441,8543.4089 6910.2455,8543.4089 6910.2455,8343.4089 6910.2455,8143.4089 6910.2455,7943.4089 6910.2455,7743.4089 6910.2455,7543.4089 6910.2455,7343.4089 6910.2455,7143.4089 6910.2455,6943.4089 6910.2455,6743.4089 6910.2455,6543.4089 6910.2455,6343.4089 6910.2455,6143.4089 6910.2455,5943.4089 6910.2455,5743.4089 6910.2455,5543.4089 6910.2455,5343.4089 6910.2455,5143.4089 6910.2455,4943.4089 6910.2455,4743.4089 6910.2455,4543.4089 6441,4543.4089"/>
+<circle cx="6910.2455" cy="8543.4089" r="25" fill="#c00000"/>
+<text transform="translate(6985.2455 8543.4089)" y="57.5" font-size="159.7222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#c00000" stroke="none">-496.7</text>
+<polyline points="6441,4543.4089 6441,4556.5911 6791,4556.5911 7141,4556.5911 7491,4556.5911 7841,4556.5911 8191,4556.5911 8541,4556.5911 8891,4556.5911 9241,4556.5911 9591,4556.5911 9941,4556.5911 10291,4556.5911 10641,4556.5911 10991,4556.5911 11341,4556.5911 11691,4556.5911 12041,4556.5911 12391,4556.5911 12741,4556.5911 13091,4556.5911 13441,4556.5911 13441,4543.4089"/>
+<circle cx="6441" cy="4556.5911" r="25" fill="#c00000"/>
+<text transform="translate(6441 4631.5911)" y="115" font-size="159.7222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#c00000" stroke="none">-13.95</text>
+<polyline points="13441,8543.4089 13918.0532,8543.4089 13918.0532,8343.4089 13918.0532,8143.4089 13918.0532,7943.4089 13918.0532,7743.4089 13918.0532,7543.4089 13918.0532,7343.4089 13918.0532,7143.4089 13918.0532,6943.4089 13918.0532,6743.4089 13918.0532,6543.4089 13918.0532,6343.4089 13918.0532,6143.4089 13918.0532,5943.4089 13918.0532,5743.4089 13918.0532,5543.4089 13918.0532,5343.4089 13918.0532,5143.4089 13918.0532,4943.4089 13918.0532,4743.4089 13918.0532,4543.4089 13441,4543.4089"/>
+<circle cx="13918.0532" cy="8543.4089" r="25" fill="#c00000"/>
+<text transform="translate(13993.0532 8543.4089)" y="57.5" font-size="159.7222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#c00000" stroke="none">-505</text>
+</g>
+<g id="layer-DIAGRAM_LO" stroke="#1f4e9c" stroke-width="15" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polyline points="6441,8543.4089 7137.0962,8543.4089 7137.0962,8343.4089 7137.0962,8143.4089 7137.0962,7943.4089 7137.0962,7743.4089 7137.0962,7543.4089 7137.0962,7343.4089 7137.0962,7143.4089 7137.0962,6943.4089 7137.0962,6743.4089 7137.0962,6543.4089 7137.0962,6343.4089 7137.0962,6143.4089 7137.0962,5943.4089 7137.0962,5743.4089 7137.0962,5543.4089 7137.0962,5343.4089 7137.0962,5143.4089 7137.0962,4943.4089 7137.0962,4743.4089 7137.0962,4543.4089 6441,4543.4089"/>
+<circle cx="7137.0962" cy="8543.4089" r="25" fill="#1f4e9c"/>
+<text transform="translate(7662.0962 8543.4089)" y="57.5" font-size="159.7222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#1f4e9c" stroke="none">-736.9</text>
+<polyline points="6441,4543.4089 6441,4580.9339 6791,4580.9339 7141,4580.9339 7491,4580.9339 7841,4580.9339 8191,4580.9339 8541,4580.9339 8891,4580.9339 9241,4580.9339 9591,4580.9339 9941,4580.9339 10291,4580.9339 10641,4580.9339 10991,4580.9339 11341,4580.9339 11691,4580.9339 12041,4580.9339 12391,4580.9339 12741,4580.9339 13091,4580.9339 13441,4580.9339 13441,4543.4089"/>
+<circle cx="6441" cy="4580.9339" r="25" fill="#1f4e9c"/>
+<text transform="translate(6441 4805.9339)" y="115" font-size="159.7222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#1f4e9c" stroke="none">-39.72</text>
+<polyline points="13441,8543.4089 14141,8543.4089 14141,8343.4089 14141,8143.4089 14141,7943.4089 14141,7743.4089 14141,7543.4089 14141,7343.4089 14141,7143.4089 14141,6943.4089 14141,6743.4089 14141,6543.4089 14141,6343.4089 14141,6143.4089 14141,5943.4089 14141,5743.4089 14141,5543.4089 14141,5343.4089 14141,5143.4089 14141,4943.4089 14141,4743.4089 14141,4543.4089 13441,4543.4089"/>
+<circle cx="14141" cy="8543.4089" r="25" fill="#1f4e9c"/>
+<text transform="translate(14516 8543.4089)" y="57.5" font-size="159.7222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#1f4e9c" stroke="none">-741</text>
+</g>
+<g id="layer-BORDER" stroke="#000000" stroke-width="25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="500,14350 20500,14350 20500,500 500,500"/>
+<line x1="500" y1="12650" x2="20500" y2="12650"/>
+</g>
+<g id="layer-TITLE" stroke="#000000" stroke-width="12.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="9000" y1="14350" x2="9000" y2="12650"/>
+<line x1="15750" y1="14350" x2="15750" y2="12650"/>
+</g>
+<g id="layer-STAMP" stroke="#c00000" stroke-width="17.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text transform="translate(650 12800)" y="225" font-size="312.5" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#c00000" stroke="none">ENGINEER'S SKETCH - NOT FOR CONSTRUCTION</text>
+</g>
+</svg>

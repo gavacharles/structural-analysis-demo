@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 2100 1485">
+<title>C2 column section, C30/37</title>
+<rect x="0" y="0" width="2100" height="1485" fill="#ffffff"/>
+<g id="layer-CONCRETE" stroke="#000000" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="756.3,763.75 1056.3,763.75 1056.3,463.75 756.3,463.75" fill="#ececec"/>
+</g>
+<g id="layer-LINKS" stroke="#1f4e9c" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="795.3,724.75 1017.3,724.75 1017.3,502.75 795.3,502.75"/>
+</g>
+<g id="layer-BARS" stroke="#000000" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="809.3" cy="710.75" r="10" fill="#000000"/>
+<circle cx="809.3" cy="613.75" r="10" fill="#000000"/>
+<circle cx="809.3" cy="516.75" r="10" fill="#000000"/>
+<circle cx="1003.3" cy="710.75" r="10" fill="#000000"/>
+<circle cx="1003.3" cy="613.75" r="10" fill="#000000"/>
+<circle cx="1003.3" cy="516.75" r="10" fill="#000000"/>
+</g>
+<g id="layer-DIMS" stroke="#404040" stroke-width="0.9" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="756.3" y1="768.75" x2="756.3" y2="806.25"/>
+<line x1="1056.3" y1="768.75" x2="1056.3" y2="806.25"/>
+<line x1="756.3" y1="798.75" x2="1056.3" y2="798.75"/>
+<line x1="752.0574" y1="802.9926" x2="760.5426" y2="794.5074"/>
+<line x1="1052.0574" y1="802.9926" x2="1060.5426" y2="794.5074"/>
+<text transform="translate(906.3 802.75)" y="10" font-size="13.8889" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#404040" stroke="none">h = 300</text>
+<line x1="751.3" y1="763.75" x2="713.8" y2="763.75"/>
+<line x1="751.3" y1="463.75" x2="713.8" y2="463.75"/>
+<line x1="721.3" y1="763.75" x2="721.3" y2="463.75"/>
+<line x1="725.5426" y1="767.9926" x2="717.0574" y2="759.5074"/>
+<line x1="725.5426" y1="467.9926" x2="717.0574" y2="459.5074"/>
+<text transform="translate(717.3 613.75) rotate(-90)" y="0" font-size="13.8889" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#404040" stroke="none">b = 300</text>
+</g>
+<g id="layer-TEXT" stroke="#000000" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="906.3" y1="848.75" x2="1086.3" y2="848.75"/>
+<polygon points="1096.3,848.75 1086.3,845.25 1086.3,852.25" fill="#000000"/>
+<line x1="906.3" y1="848.75" x2="726.3" y2="848.75"/>
+<polygon points="716.3,848.75 726.3,852.25 726.3,845.25" fill="#000000"/>
+<text transform="translate(906.3 858.75)" y="11.5" font-size="15.9722" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">frame plane: frame moments act about the vertical axis of this view</text>
+<text transform="translate(1106.3 463.75)" y="11.5" font-size="15.9722" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">3H20 on each face normal to the frame plane</text>
+<text transform="translate(1106.3 484.75)" y="11.5" font-size="15.9722" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">As,total = 1885 mm²</text>
+<text transform="translate(1106.3 505.75)" y="11.5" font-size="15.9722" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Links H8@240</text>
+<text transform="translate(1106.3 526.75)" y="11.5" font-size="15.9722" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Cover to links: 35</text>
+<text transform="translate(1106.3 547.75)" y="11.5" font-size="15.9722" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">d2 = 53</text>
+<text transform="translate(1106.3 568.75)" y="11.5" font-size="15.9722" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">l0 = 5.6 m, sway</text>
+<text transform="translate(906.3 893.75)" y="17.5" font-size="24.3056" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">C2 COLUMN SECTION</text>
+<text transform="translate(65 1325)" y="15" font-size="20.8333" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">RC portal demo</text>
+<text transform="translate(65 1357.5)" y="10" font-size="13.8889" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Bars as checked by rc_ec2 (report section 11): positions from cover, link and bar size.</text>
+<text transform="translate(65 1375.5)" y="10" font-size="13.8889" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Not shown: bar shapes (BS 8666), laps, anchorage, curtailment, flange and distribution bars.</text>
+<text transform="translate(65 1393.5)" y="10" font-size="13.8889" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">rc_ec2 governing utilisation 1.179 (ULS-610b-13): FAILS.</text>
+<text transform="translate(915 1280)" y="17.5" font-size="24.3056" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">C2 column section, C30/37</text>
+<text transform="translate(915 1315)" y="12.5" font-size="17.3611" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Sheet: C2-section</text>
+<text transform="translate(1590 1280)" y="12.5" font-size="17.3611" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Scale 1:5 at A3</text>
+<text transform="translate(1590 1308)" y="12.5" font-size="17.3611" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Date: 2026-12-07</text>
+<text transform="translate(1590 1336)" y="12.5" font-size="17.3611" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Source: rc-frame.toml</text>
+<text transform="translate(1590 1364)" y="12.5" font-size="17.3611" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Drawn by draw.py (drawings package)</text>
+<text transform="translate(1590 1392)" y="12.5" font-size="17.3611" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Dimensions in mm unless noted</text>
+</g>
+<g id="layer-STAMP" stroke="#c00000" stroke-width="1.75" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text transform="translate(906.3 423.75)" y="0" font-size="27.7778" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#c00000" stroke="none">FAILS rc_ec2 CHECK (utilisation 1.179)</text>
+<text transform="translate(65 1280)" y="22.5" font-size="31.25" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#c00000" stroke="none">ENGINEER'S SKETCH - NOT FOR CONSTRUCTION</text>
+</g>
+<g id="layer-BORDER" stroke="#000000" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="50,1435 2050,1435 2050,50 50,50"/>
+<line x1="50" y1="1265" x2="2050" y2="1265"/>
+</g>
+<g id="layer-TITLE" stroke="#000000" stroke-width="1.25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="900" y1="1435" x2="900" y2="1265"/>
+<line x1="1575" y1="1435" x2="1575" y2="1265"/>
+</g>
+</svg>

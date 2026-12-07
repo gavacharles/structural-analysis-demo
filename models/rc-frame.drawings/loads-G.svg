@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420mm" height="297mm" viewBox="0 0 10500 7425">
+<title>Load case G (PERMANENT)</title>
+<rect x="0" y="0" width="10500" height="7425" fill="#ffffff"/>
+<g id="layer-FRAME_THIN" stroke="#9a9a9a" stroke-width="6.25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1762.25" y1="5530" x2="1762.25" y2="1530"/>
+<line x1="1762.25" y1="1530" x2="8762.25" y2="1530"/>
+<line x1="8762.25" y1="5530" x2="8762.25" y2="1530"/>
+</g>
+<g id="layer-TEXT" stroke="#000000" stroke-width="6.25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text transform="translate(1837.25 3530)" y="35" font-size="97.2222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">C1</text>
+<text transform="translate(5262.25 1605)" y="35" font-size="97.2222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">B1</text>
+<text transform="translate(8837.25 3530)" y="35" font-size="97.2222" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#000000" stroke="none">C2</text>
+<text transform="translate(325 6625)" y="75" font-size="104.1667" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">RC portal demo</text>
+<text transform="translate(325 6787.5)" y="50" font-size="69.4444" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Characteristic values as entered, unfactored.</text>
+<text transform="translate(4575 6400)" y="87.5" font-size="121.5278" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Load case G (PERMANENT)</text>
+<text transform="translate(4575 6575)" y="62.5" font-size="86.8056" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Sheet: loads-G</text>
+<text transform="translate(7950 6400)" y="62.5" font-size="86.8056" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Scale 1:25 at A3</text>
+<text transform="translate(7950 6540)" y="62.5" font-size="86.8056" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Date: 2026-12-07</text>
+<text transform="translate(7950 6680)" y="62.5" font-size="86.8056" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Source: rc-frame.toml</text>
+<text transform="translate(7950 6820)" y="62.5" font-size="86.8056" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Drawn by draw.py (drawings package)</text>
+<text transform="translate(7950 6960)" y="62.5" font-size="86.8056" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#000000" stroke="none">Dimensions in mm unless noted</text>
+</g>
+<g id="layer-SUPPORTS" stroke="#000000" stroke-width="6.25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1637.25" y1="5530" x2="1887.25" y2="5530"/>
+<line x1="1637.25" y1="5530" x2="1599.75" y2="5567.5"/>
+<line x1="1687.25" y1="5530" x2="1649.75" y2="5567.5"/>
+<line x1="1737.25" y1="5530" x2="1699.75" y2="5567.5"/>
+<line x1="1787.25" y1="5530" x2="1749.75" y2="5567.5"/>
+<line x1="1837.25" y1="5530" x2="1799.75" y2="5567.5"/>
+<line x1="1887.25" y1="5530" x2="1849.75" y2="5567.5"/>
+<line x1="8637.25" y1="5530" x2="8887.25" y2="5530"/>
+<line x1="8637.25" y1="5530" x2="8599.75" y2="5567.5"/>
+<line x1="8687.25" y1="5530" x2="8649.75" y2="5567.5"/>
+<line x1="8737.25" y1="5530" x2="8699.75" y2="5567.5"/>
+<line x1="8787.25" y1="5530" x2="8749.75" y2="5567.5"/>
+<line x1="8837.25" y1="5530" x2="8799.75" y2="5567.5"/>
+<line x1="8887.25" y1="5530" x2="8849.75" y2="5567.5"/>
+</g>
+<g id="layer-LOADS" stroke="#b5530b" stroke-width="6.25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="1762.25" y1="1255" x2="1762.25" y2="1490"/>
+<polygon points="1762.25,1530 1776.25,1490 1748.25,1490" fill="#b5530b"/>
+<line x1="2345.5833" y1="1255" x2="2345.5833" y2="1490"/>
+<polygon points="2345.5833,1530 2359.5833,1490 2331.5833,1490" fill="#b5530b"/>
+<line x1="2928.9167" y1="1255" x2="2928.9167" y2="1490"/>
+<polygon points="2928.9167,1530 2942.9167,1490 2914.9167,1490" fill="#b5530b"/>
+<line x1="3512.25" y1="1255" x2="3512.25" y2="1490"/>
+<polygon points="3512.25,1530 3526.25,1490 3498.25,1490" fill="#b5530b"/>
+<line x1="4095.5833" y1="1255" x2="4095.5833" y2="1490"/>
+<polygon points="4095.5833,1530 4109.5833,1490 4081.5833,1490" fill="#b5530b"/>
+<line x1="4678.9167" y1="1255" x2="4678.9167" y2="1490"/>
+<polygon points="4678.9167,1530 4692.9167,1490 4664.9167,1490" fill="#b5530b"/>
+<line x1="5262.25" y1="1255" x2="5262.25" y2="1490"/>
+<polygon points="5262.25,1530 5276.25,1490 5248.25,1490" fill="#b5530b"/>
+<line x1="5845.5833" y1="1255" x2="5845.5833" y2="1490"/>
+<polygon points="5845.5833,1530 5859.5833,1490 5831.5833,1490" fill="#b5530b"/>
+<line x1="6428.9167" y1="1255" x2="6428.9167" y2="1490"/>
+<polygon points="6428.9167,1530 6442.9167,1490 6414.9167,1490" fill="#b5530b"/>
+<line x1="7012.25" y1="1255" x2="7012.25" y2="1490"/>
+<polygon points="7012.25,1530 7026.25,1490 6998.25,1490" fill="#b5530b"/>
+<line x1="7595.5833" y1="1255" x2="7595.5833" y2="1490"/>
+<polygon points="7595.5833,1530 7609.5833,1490 7581.5833,1490" fill="#b5530b"/>
+<line x1="8178.9167" y1="1255" x2="8178.9167" y2="1490"/>
+<polygon points="8178.9167,1530 8192.9167,1490 8164.9167,1490" fill="#b5530b"/>
+<line x1="8762.25" y1="1255" x2="8762.25" y2="1490"/>
+<polygon points="8762.25,1530 8776.25,1490 8748.25,1490" fill="#b5530b"/>
+<polyline points="1762.25,1255 2345.5833,1255 2928.9167,1255 3512.25,1255 4095.5833,1255 4678.9167,1255 5262.25,1255 5845.5833,1255 6428.9167,1255 7012.25,1255 7595.5833,1255 8178.9167,1255 8762.25,1255"/>
+<text transform="translate(3512.25 1217.5)" y="0" font-size="79.8611" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#b5530b" stroke="none">30 kN/m</text>
+<line x1="1762.25" y1="1090" x2="1762.25" y2="1480"/>
+<polygon points="1762.25,1530 1779.75,1480 1744.75,1480" fill="#b5530b"/>
+<text transform="translate(1762.25 1065)" y="0" font-size="79.8611" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#b5530b" stroke="none">400 kN</text>
+<line x1="8762.25" y1="1090" x2="8762.25" y2="1480"/>
+<polygon points="8762.25,1530 8779.75,1480 8744.75,1480" fill="#b5530b"/>
+<text transform="translate(8762.25 1065)" y="0" font-size="79.8611" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="middle" fill="#b5530b" stroke="none">400 kN</text>
+</g>
+<g id="layer-BORDER" stroke="#000000" stroke-width="12.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<polygon points="250,7175 10250,7175 10250,250 250,250"/>
+<line x1="250" y1="6325" x2="10250" y2="6325"/>
+</g>
+<g id="layer-TITLE" stroke="#000000" stroke-width="6.25" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<line x1="4500" y1="7175" x2="4500" y2="6325"/>
+<line x1="7875" y1="7175" x2="7875" y2="6325"/>
+</g>
+<g id="layer-STAMP" stroke="#c00000" stroke-width="8.75" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<text transform="translate(325 6400)" y="112.5" font-size="156.25" font-family="DejaVu Sans, Arial, Helvetica, sans-serif" text-anchor="start" fill="#c00000" stroke="none">ENGINEER'S SKETCH - NOT FOR CONSTRUCTION</text>
+</g>
+</svg>
